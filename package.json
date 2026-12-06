@@ -34,7 +34,7 @@
     "@tauri-apps/api": "^2.0.0",
     "@tauri-apps/plugin-notification": "~2.8.1",
     "codemirror": "^6.0.0",
-    "dompurify": "^3.2.0",
+    "dompurify": "^3.5.0",
     "marked": "^15.0.0"
   }
 }
